@@ -1,0 +1,47 @@
+{
+  "name": "Starfield",
+  "durationSec": 90,
+  "player": {
+    "speed": 280,
+    "lives": 3
+  },
+  "waves": [
+    {
+      "at": 0,
+      "starEvery": 0.9,
+      "rockEvery": 1.6,
+      "rockSpeed": [
+        90,
+        150
+      ]
+    },
+    {
+      "at": 20,
+      "starEvery": 0.8,
+      "rockEvery": 1.1,
+      "rockSpeed": [
+        110,
+        190
+      ]
+    },
+    {
+      "at": 45,
+      "starEvery": 0.7,
+      "rockEvery": 0.8,
+      "rockSpeed": [
+        130,
+        230
+      ]
+    },
+    {
+      "at": 70,
+      "starEvery": 0.6,
+      "rockEvery": 0.55,
+      "rockSpeed": [
+        150,
+        270
+      ]
+    }
+  ],
+  "heartEvery": 25
+}

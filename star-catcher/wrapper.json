@@ -1,0 +1,40 @@
+{
+  "name": "Star Catcher",
+  "identifier": "org.html2exe.samples.starcatcher",
+  "version": "1.0.0",
+  "publisher": "Html2Exe Samples",
+  "description": "Html2Exe sample game: catch stars, dodge rocks.",
+  "window": {
+    "title": "Star Catcher",
+    "width": 960,
+    "height": 760,
+    "minWidth": 480,
+    "minHeight": 400,
+    "fullscreen": false,
+    "resizable": true
+  },
+  "webDir": ".",
+  "pack": {
+    "dirs": [
+      "assets"
+    ],
+    "include": [],
+    "encryption": "off",
+    "partSizeMiB": 1500
+  },
+  "strip": [
+    "README.md",
+    "LICENSE.txt"
+  ],
+  "installer": "auto",
+  "lockdown": true,
+  "allowedApiHosts": [],
+  "allowedExternalHosts": [
+    "html2exe.org"
+  ],
+  "updater": {
+    "pubkey": "",
+    "endpoints": []
+  },
+  "output": "h2e-out"
+}
